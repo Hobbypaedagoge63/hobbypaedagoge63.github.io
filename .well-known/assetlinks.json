@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "de.berufskolleg.stoerungen",
+      "sha256_cert_fingerprints": [
+        "2F:BD:73:62:FF:10:FC:94:A6:94:98:32:07:22:1C:E8:92:F5:3E:14:22:63:63:C3:00:55:20:63:33:EA:2B:6A"
+      ]
+    }
+  }
+]
